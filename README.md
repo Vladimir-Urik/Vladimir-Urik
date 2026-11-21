@@ -30,6 +30,15 @@ I build products end to end: the database and the API, the web panel people clic
       <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-171525?style=flat-square&logo=clickhouse&logoColor=f2efe8">
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>CreativeHill Panel</h4>
+      The platform a whole school runs on: equipment rental, issue reporting, absence excuses and Linux servers for students. One Laravel backend for a React web panel and a Flutter app.
+      <br><br>
+      <img alt="Laravel" src="https://img.shields.io/badge/Laravel-171525?style=flat-square&logo=laravel&logoColor=f2efe8">
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-171525?style=flat-square&logo=flutter&logoColor=f2efe8">
+    </td>
+  </tr>
 </table>
 
 ### Inventory
