@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Vladimír Urík, fullstack developer from the Czech Republic" src="assets/banner-dark.svg" width="100%">
-</picture>
+<a href="https://vladimirurik.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img alt="Vladimír Urík, fullstack developer from the Czech Republic" src="assets/banner-dark.svg" width="100%">
+  </picture>
+</a>
 
 I build products end to end: the database and the API, the web panel people click through, the app in their pocket and the Linux box it all runs on. Seven years in, I still like the boring parts best, because that is where software either holds up or falls over.
 
@@ -19,11 +21,12 @@ I build products end to end: the database and the API, the web panel people clic
       <h4><a href="https://github.com/Vladimir-Urik/OxMgr">OxMgr</a></h4>
       A lighter PM2 alternative in Rust. Supervises any executable on Linux, macOS and Windows, with health checks, log rotation, a terminal UI and a web dashboard.
       <br><br>
+      <a href="https://vladimirurik.com/work/oxmgr"><img alt="Read the story" src="https://img.shields.io/badge/read%20the%20story-171525?style=flat-square&logoColor=f2efe8"></a>
       <a href="https://github.com/Vladimir-Urik/OxMgr"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Vladimir-Urik/OxMgr?style=flat-square&label=stars&color=b49cff&labelColor=171525"></a>
       <img alt="Rust" src="https://img.shields.io/badge/Rust-171525?style=flat-square&logo=rust&logoColor=f2efe8">
     </td>
     <td width="50%" valign="top">
-      <h4>darkluna</h4>
+      <h4><a href="https://vladimirurik.com/work/darkluna">darkluna</a></h4>
       Self-hosted monitoring for Laravel. Speaks the Nightwatch and Sentry protocols, so your telemetry stays on your own server. One Rust binary next to ClickHouse.
       <br><br>
       <img alt="Rust" src="https://img.shields.io/badge/Rust-171525?style=flat-square&logo=rust&logoColor=f2efe8">
@@ -32,7 +35,7 @@ I build products end to end: the database and the API, the web panel people clic
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>CreativeHill Panel</h4>
+      <h4><a href="https://vladimirurik.com/work/creativehill-panel">CreativeHill Panel</a></h4>
       The platform a whole school runs on: equipment rental, issue reporting, absence excuses and Linux servers for students. One Laravel backend for a React web panel and a Flutter app.
       <br><br>
       <img alt="Laravel" src="https://img.shields.io/badge/Laravel-171525?style=flat-square&logo=laravel&logoColor=f2efe8">
@@ -65,4 +68,5 @@ I build products end to end: the database and the API, the web panel people clic
 Open to freelance projects and full-time roles. Tell me what you are building and where I can help.
 
 <a href="mailto:vladimir.urik@empellio.com"><img alt="Email" src="https://img.shields.io/badge/vladimir.urik%40empellio.com-171525?style=for-the-badge&logo=maildotru&logoColor=b49cff"></a>
+<a href="https://vladimirurik.com"><img alt="Website" src="https://img.shields.io/badge/vladimirurik.com-171525?style=for-the-badge&logo=googlechrome&logoColor=b49cff"></a>
 <a href="https://www.linkedin.com/in/vladimir-urik/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171525?style=for-the-badge&logo=linkedin&logoColor=b49cff"></a>
