@@ -44,7 +44,15 @@ I build products end to end: the database and the API, the web panel people clic
 ### Inventory
 
 <p>
-  <img alt="Tools I work with" src="https://skillicons.dev/icons?i=laravel,php,react,ts,tailwind,flutter,rust,go,java,kotlin,mysql,postgres,redis,docker,linux,nginx&perline=8&theme=dark">
+  <img alt="Tools I work with" src="https://skillicons.dev/icons?i=laravel,php,react,nextjs,ts,tailwind,flutter,tauri,rust,kotlin,java,spring,go,nodejs,postgres,supabase,mysql,redis,linux,docker,aws&perline=7&theme=dark">
+</p>
+<p>
+  <img alt="Inertia" src="https://img.shields.io/badge/Inertia-171525?style=flat-square&logo=inertia&logoColor=f2efe8">
+  <img alt="Quarkus" src="https://img.shields.io/badge/Quarkus-171525?style=flat-square&logo=quarkus&logoColor=f2efe8">
+  <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-171525?style=flat-square&logo=clickhouse&logoColor=f2efe8">
+  <img alt="Typesense" src="https://img.shields.io/badge/Typesense-171525?style=flat-square&logoColor=f2efe8">
+  <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-171525?style=flat-square&logo=proxmox&logoColor=f2efe8">
+  <img alt="Caddy" src="https://img.shields.io/badge/Caddy-171525?style=flat-square&logo=caddy&logoColor=f2efe8">
 </p>
 
 <picture>
