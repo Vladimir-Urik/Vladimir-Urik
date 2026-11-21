@@ -23,22 +23,15 @@ I build products end to end: the database and the API, the web panel people clic
       <img alt="Rust" src="https://img.shields.io/badge/Rust-171525?style=flat-square&logo=rust&logoColor=f2efe8">
     </td>
     <td width="50%" valign="top">
-      <h4>CreativeHill Panel</h4>
-      The platform a whole school runs on: equipment rental, issue reporting, absence excuses and Linux servers for students. One Laravel backend for a React web panel and a Flutter app.
-      <br><br>
-      <img alt="Laravel" src="https://img.shields.io/badge/Laravel-171525?style=flat-square&logo=laravel&logoColor=f2efe8">
-      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-171525?style=flat-square&logo=flutter&logoColor=f2efe8">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h4>darkluna</h4>
       Self-hosted monitoring for Laravel. Speaks the Nightwatch and Sentry protocols, so your telemetry stays on your own server. One Rust binary next to ClickHouse.
       <br><br>
       <img alt="Rust" src="https://img.shields.io/badge/Rust-171525?style=flat-square&logo=rust&logoColor=f2efe8">
       <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-171525?style=flat-square&logo=clickhouse&logoColor=f2efe8">
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4><a href="https://github.com/Vladimir-Urik/cl">cl</a></h4>
       A small file explorer for the Linux terminal, written in Go, for moving around a server without typing <code>ls</code> forty times.
       <br><br>
