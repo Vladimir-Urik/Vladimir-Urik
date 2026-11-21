@@ -30,14 +30,6 @@ I build products end to end: the database and the API, the web panel people clic
       <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-171525?style=flat-square&logo=clickhouse&logoColor=f2efe8">
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4><a href="https://github.com/Vladimir-Urik/cl">cl</a></h4>
-      A small file explorer for the Linux terminal, written in Go, for moving around a server without typing <code>ls</code> forty times.
-      <br><br>
-      <img alt="Go" src="https://img.shields.io/badge/Go-171525?style=flat-square&logo=go&logoColor=f2efe8">
-    </td>
-  </tr>
 </table>
 
 ### Inventory
