@@ -34,12 +34,21 @@ I build products end to end: the database and the API, the web panel people clic
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://vladimirurik.com/work/creativehill-panel">CreativeHill Panel</a></h4>
       The platform a whole school runs on: equipment rental, issue reporting, absence excuses and Linux servers for students. One Laravel backend for a React web panel and a Flutter app.
       <br><br>
       <img alt="Laravel" src="https://img.shields.io/badge/Laravel-171525?style=flat-square&logo=laravel&logoColor=f2efe8">
       <img alt="Flutter" src="https://img.shields.io/badge/Flutter-171525?style=flat-square&logo=flutter&logoColor=f2efe8">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://ateams.cz/">ATEAMS</a></h4>
+      Website for the Discord community that connects admin teams of Czech and Slovak Minecraft servers. A Nether world rendered in Blender and brought to life with CSS and canvas, without any 3D library in the browser.
+      <br><br>
+      <a href="https://github.com/ATEAMS-CZ/Web"><img alt="View the source" src="https://img.shields.io/badge/view%20the%20source-171525?style=flat-square&logo=github&logoColor=f2efe8"></a>
+      <img alt="React" src="https://img.shields.io/badge/React-171525?style=flat-square&logo=react&logoColor=f2efe8">
+      <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-171525?style=flat-square&logo=typescript&logoColor=f2efe8">
+      <img alt="Blender" src="https://img.shields.io/badge/Blender-171525?style=flat-square&logo=blender&logoColor=f2efe8">
     </td>
   </tr>
 </table>
